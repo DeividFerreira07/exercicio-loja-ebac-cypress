@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Testes End to End - Ebac Shop
 ### Exercício para os alunos de Qualidade de software da EBAC 
 
@@ -52,3 +53,6 @@ Qualidade de software
 
 
 
+=======
+# exercicio-loja-ebac-cyoress
+>>>>>>> 1d5c10be274d98abcf389057dbda379cd896c705
